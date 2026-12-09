@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Northstar beginner-friendly landing page</title>
+  <desc id="description">A simple green-and-white SaaS landing page with a dashboard preview and three project progress bars.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8faf4"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="13" flood-color="#203027" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#background)"/>
+  <rect width="1200" height="70" fill="#ffffff"/>
+  <path d="M0 70h1200" stroke="#e4e9e2"/>
+  <g transform="translate(80 23)">
+    <g fill="#294031">
+      <rect width="10" height="10" rx="3"/>
+      <rect x="14" width="10" height="10" rx="3" fill="#a7cc69"/>
+      <rect y="14" width="10" height="10" rx="3" fill="#c9ef83"/>
+      <rect x="14" y="14" width="10" height="10" rx="3" fill="#7d9180"/>
+    </g>
+    <text x="34" y="19" fill="#203027" font-family="Arial,sans-serif" font-size="19" font-weight="700">northstar</text>
+  </g>
+  <g fill="#68756c" font-family="Arial,sans-serif" font-size="13">
+    <text x="440" y="42">Product</text>
+    <text x="530" y="42">Solutions</text>
+    <text x="628" y="42">Customers</text>
+    <text x="730" y="42">Testimonials</text>
+  </g>
+  <rect x="1015" y="17" width="115" height="38" rx="8" fill="#c9ef83"/>
+  <text x="1031" y="41" fill="#203027" font-family="Arial,sans-serif" font-size="12" font-weight="700">Start for free →</text>
+  <rect x="472" y="101" width="256" height="28" rx="14" fill="#edf6dc"/>
+  <circle cx="488" cy="115" r="4" fill="#8eb453"/>
+  <text x="501" y="119" fill="#435736" font-family="Arial,sans-serif" font-size="10" font-weight="700">A CLEARER WAY TO WORK TOGETHER</text>
+  <text x="600" y="194" text-anchor="middle" fill="#203027" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-2">Make great work happen</text>
+  <text x="600" y="254" text-anchor="middle" fill="#7b8e63" font-family="Georgia,serif" font-size="52" font-style="italic">together.</text>
+  <text x="600" y="286" text-anchor="middle" fill="#68756c" font-family="Arial,sans-serif" font-size="14">Bring your projects, people, and progress into one friendly workspace.</text>
+  <rect x="465" y="310" width="190" height="46" rx="8" fill="#c9ef83"/>
+  <text x="487" y="339" fill="#203027" font-family="Arial,sans-serif" font-size="13" font-weight="700">Get started for free →</text>
+  <text x="600" y="379" text-anchor="middle" fill="#68756c" font-family="Arial,sans-serif" font-size="11">Free to start. No credit card needed.</text>
+  <g filter="url(#shadow)">
+    <rect x="155" y="410" width="890" height="235" rx="14" fill="#fff" stroke="#e4e9e2"/>
+  </g>
+  <g transform="translate(182 432)">
+    <text fill="#73924f" font-family="Arial,sans-serif" font-size="19">✳</text>
+    <text x="25" y="16" fill="#203027" font-family="Arial,sans-serif" font-size="13" font-weight="700">northstar</text>
+    <rect x="690" y="0" width="166" height="28" rx="14" fill="#edf6dc"/>
+    <circle cx="706" cy="14" r="4" fill="#8eb453"/>
+    <text x="718" y="18" fill="#435736" font-family="Arial,sans-serif" font-size="9" font-weight="700">YOUR TEAM WORKSPACE</text>
+    <text y="61" fill="#587441" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1">YOUR TEAM AT A GLANCE</text>
+    <text y="88" fill="#203027" font-family="Arial,sans-serif" font-size="22" font-weight="700">Good morning, Olivia!</text>
+    <text y="108" fill="#68756c" font-family="Arial,sans-serif" font-size="11">Here’s what your team is working on this week.</text>
+    <g transform="translate(0 126)">
+      <rect width="265" height="54" rx="8" fill="#fcfdfb" stroke="#e4e9e2"/>
+      <rect x="278" width="265" height="54" rx="8" fill="#fcfdfb" stroke="#e4e9e2"/>
+      <rect x="556" width="278" height="54" rx="8" fill="#fcfdfb" stroke="#e4e9e2"/>
+      <g fill="#68756c" font-family="Arial,sans-serif" font-size="10">
+        <text x="15" y="18">Tasks completed</text>
+        <text x="293" y="18">Projects on track</text>
+        <text x="571" y="18">Team check-ins</text>
+      </g>
+      <g fill="#203027" font-family="Arial,sans-serif" font-size="21" font-weight="700">
+        <text x="15" y="43">24</text>
+        <text x="293" y="43">6</text>
+        <text x="571" y="43">12</text>
+      </g>
+    </g>
+    <text y="205" fill="#203027" font-family="Arial,sans-serif" font-size="11" font-weight="700">This week’s projects</text>
+    <g transform="translate(0 218)" font-family="Arial,sans-serif" font-size="9">
+      <text fill="#455149">Website refresh</text>
+      <rect x="150" y="-7" width="590" height="7" rx="4" fill="#edf1e8"/>
+      <rect x="150" y="-7" width="425" height="7" rx="4" fill="#a9cc79"/>
+      <text x="754" y="0" fill="#68756c">72%</text>
+      <text y="22" fill="#455149">Mobile app</text>
+      <rect x="150" y="15" width="590" height="7" rx="4" fill="#edf1e8"/>
+      <rect x="150" y="15" width="283" height="7" rx="4" fill="#b6a8df"/>
+      <text x="754" y="22" fill="#68756c">48%</text>
+    </g>
+  </g>
+</svg>
