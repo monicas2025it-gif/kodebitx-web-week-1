@@ -4,13 +4,13 @@ A polished, responsive SaaS marketing page and UI component showcase built for t
 
 ## Project overview
 
-Northstar brings projects, people, and progress into a clear shared workspace. The landing page introduces the product, shows a simple dashboard preview, explains core features, and shares customer stories.
+Northstar brings projects, people, and progress into a clear shared workspace. The landing page introduces the product, shows a simple dashboard preview, explains core features, demonstrates interactive reusable UI components, and shares customer stories.
 
 ## Features
 
 - Responsive marketing page with mobile navigation drawer
 - Product dashboard preview built from accessible HTML and CSS
-- Features, testimonials, and footer sections
+- Features, interactive component showcase, testimonials, and footer sections
 - Accessible signup dialog with keyboard dismissal and form confirmation
 - Reusable, typed Button, Badge, Card, and Modal components
 - Semantic landmarks, accessible labels, focus styles, and reduced-motion support
@@ -67,6 +67,13 @@ components/
   ui/              Reusable Button, Badge, Card, and Modal
 public/
   northstar-preview.svg
+  screenshots/
+    northstar-hero.png
+    northstar-dashboard.png
+    northstar-features.png
+    northstar-components.png
+    northstar-testimonials.png
+    northstar-footer.png
 ```
 
 ## Preview
@@ -75,9 +82,25 @@ public/
 
 The preview illustration is included in the repository so the README renders without a separate image-hosting service.
 
+## Screenshots
+
+| Hero | Dashboard |
+|:---:|:---:|
+| <img src="./public/screenshots/northstar-hero.png" alt="Northstar hero section" width="100%"> | <img src="./public/screenshots/northstar-dashboard.png" alt="Northstar team dashboard preview" width="100%"> |
+
+| Features | UI components |
+|:---:|:---:|
+| <img src="./public/screenshots/northstar-features.png" alt="Northstar feature cards" width="100%"> | <img src="./public/screenshots/northstar-components.png" alt="Northstar interactive UI component showcase" width="100%"> |
+
+| Testimonials | Footer |
+|:---:|:---:|
+| <img src="./public/screenshots/northstar-testimonials.png" alt="Northstar customer testimonials" width="100%"> | <img src="./public/screenshots/northstar-footer.png" alt="Northstar page footer" width="100%"> |
+
 ## Deployment
 
 ### Vercel
+
+Live site: [kodebitx-web-week-1-tau.vercel.app](https://kodebitx-web-week-1-tau.vercel.app).
 
 Import the repository into Vercel. The default Next.js settings are detected automatically; use `npm run build` as the build command.
 
