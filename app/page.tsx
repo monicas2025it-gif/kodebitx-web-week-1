@@ -189,6 +189,96 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section aria-labelledby="showcase-title" className="section showcase-section" id="components">
+          <div className="container">
+            <div className="section-heading showcase-heading">
+              <Badge tone="lime">THE NORTHSTAR UI KIT</Badge>
+              <h2 id="showcase-title">Simple by design. <span>Ready for anything.</span></h2>
+              <p>A few reusable building blocks behind the Northstar experience.</p>
+            </div>
+            <div className="showcase-grid">
+              <Card className="showcase-card">
+                <div className="showcase-card-heading">
+                  <span className="showcase-number">01</span>
+                  <div>
+                    <h3>Buttons</h3>
+                    <p>Clear actions for every moment.</p>
+                  </div>
+                </div>
+                <div className="button-examples">
+                  <Button onClick={openSignup} size="small">
+                    Primary action <Icon name="arrow-right" size={14} />
+                  </Button>
+                  <Button onClick={openSignup} size="small" variant="secondary">
+                    Secondary
+                  </Button>
+                  <Button onClick={openSignup} size="small" variant="ghost">
+                    Learn more
+                  </Button>
+                </div>
+                <span className="showcase-caption">PRIMARY · SECONDARY · GHOST</span>
+              </Card>
+
+              <Card className="showcase-card">
+                <div className="showcase-card-heading">
+                  <span className="showcase-number">02</span>
+                  <div>
+                    <h3>Badges</h3>
+                    <p>Small details, easy to spot.</p>
+                  </div>
+                </div>
+                <div className="badge-examples">
+                  <Badge dot tone="lime">In progress</Badge>
+                  <Badge dot tone="purple">On track</Badge>
+                  <Badge tone="neutral">Just shipped</Badge>
+                </div>
+                <span className="showcase-caption">STATUS · LABEL · UPDATE</span>
+              </Card>
+
+              <Card className="showcase-card">
+                <div className="showcase-card-heading">
+                  <span className="showcase-number">03</span>
+                  <div>
+                    <h3>Cards</h3>
+                    <p>Flexible surfaces for useful content.</p>
+                  </div>
+                </div>
+                <Card className="mini-card">
+                  <span className="mini-card-icon">N</span>
+                  <span>
+                    <strong>Project brief</strong>
+                    <small>Updated just now</small>
+                  </span>
+                  <span aria-hidden="true" className="mini-card-arrow">↗</span>
+                </Card>
+                <span className="showcase-caption">COMPOSABLE · RESPONSIVE</span>
+              </Card>
+
+              <Card className="showcase-card">
+                <div className="showcase-card-heading">
+                  <span className="showcase-number">04</span>
+                  <div>
+                    <h3>Modal</h3>
+                    <p>Focused interactions, right when you need them.</p>
+                  </div>
+                </div>
+                <div className="modal-example">
+                  <span aria-hidden="true" className="modal-example-icon">✳</span>
+                  <span>Want to see Northstar in action?</span>
+                  <Button onClick={openSignup} size="small" variant="secondary">
+                    Open modal
+                  </Button>
+                </div>
+                <span className="showcase-caption">ACCESSIBLE · DISMISSIBLE</span>
+              </Card>
+            </div>
+            <p className="showcase-note">
+              <span aria-hidden="true">i</span>
+              Try a button or open the modal to see the components in action.
+            </p>
+          </div>
+        </section>
+
         <section aria-labelledby="testimonials-title" className="section testimonials-section" id="testimonials">
           <div className="container">
             <div className="section-heading">
