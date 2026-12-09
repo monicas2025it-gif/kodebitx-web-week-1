@@ -6,6 +6,7 @@ const footerGroups = [
     links: [
       { label: "Overview", href: "#product" },
       { label: "Features", href: "#features" },
+      { label: "UI components", href: "#components" },
       { label: "Testimonials", href: "#testimonials" },
       { label: "Changelog", href: "#product" },
     ],
